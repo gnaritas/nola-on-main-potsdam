@@ -1,0 +1,9 @@
+{
+  "name": "nola-on-main-potsdam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NOLA ON MAIN — children's boutique, 41 Market St, Potsdam NY (websites lane)",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" }
+}

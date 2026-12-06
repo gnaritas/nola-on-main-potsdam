@@ -1,0 +1,55 @@
+{
+ "slug": "nola-on-main-potsdam",
+ "biz": "NOLA ON MAIN",
+ "detail_name": "Nola on Main",
+ "matched_name": "Nola on Main",
+ "matched_addr": "41 Market St, Potsdam, NY 13676",
+ "fid": "0x4cccddb66ad60767:0x8711f4e8f9223fe",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-06T10:46:28-0800",
+ "count": 1,
+ "photos": [
+  {
+   "file": "gph-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsikcSJd_-v7gJMjwrreeVmPs8xytWHTIbrLTxyWfyv6dNbRq9Ej-QBUo0lvrBXjQ8Wn6",
+   "bytes": 138783,
+   "w": 900,
+   "h": 675,
+   "sha256": "0acd37b509ef78306b990ff9fa68bca78f368c59344e85230686ad4c46df520e",
+   "alt": "NOLA ON MAIN storefront at 41 Market Street, Potsdam, decorated for the holidays"
+  },
+  {
+   "file": "gph-2.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939650677_122204148386938821_2247349343337775700_n.jpg",
+   "bytes": 145425,
+   "w": 1200,
+   "h": 1052,
+   "sha256": "64b4e445433ff3c6c40bbd24625e3084a9e28587cf3509194bad688812738d95",
+   "alt": "NOLA ON MAIN on Main Street, Potsdam, on a holiday night"
+  },
+  {
+   "file": "gph-3.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939651217_122204148356938821_3043402931797273036_n.jpg",
+   "bytes": 147002,
+   "w": 900,
+   "h": 1200,
+   "sha256": "6e5026f5f9204ff2ed5f956610309c5638d4d0d9f1f61dd8a82f4f88c8d92f63",
+   "alt": "A young customer holding a NOLA ON MAIN gift bag inside the boutique"
+  },
+  {
+   "file": "gph-4.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939641163_122204148398938821_9161941864480706649_n.jpg",
+   "bytes": 145824,
+   "w": 1181,
+   "h": 1200,
+   "sha256": "984f360424c95b34783457fa44aa423dac97e2b10911c0a7c0a27f62bc2eb1b4",
+   "alt": "Inside NOLA ON MAIN: racks of children's clothing and holiday decor"
+  }
+ ],
+ "photos_available_on_listing": 1,
+ "sources": {
+  "google_gmb": 1,
+  "facebook_page_posts": 3,
+  "note": "google photo via shop_photos.py harvest (fid 0x4cccddb66ad60767:0x8711f4e8f9223fe); fb-6/fb-5/fb-3 from the shop's own Facebook page post images (facebook.com/p/NOLA-on-MAIN-61578164652134), vision-checked 2026-12-06; fb-4 held back (hazy, POS screen)"
+ }
+}

@@ -4,6 +4,8 @@
   --rose:#C4685C; --rose-soft:#F3DDD7; --plum-soft:#EBDFEA; --line:#E4D9CE; --mut:#7A6F79;
 }
 *{box-sizing:border-box;margin:0;padding:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--plum);color:#fff;padding:10px 16px;z-index:99;font-weight:700;text-decoration:none;border-radius:0 0 8px 0}
+.skip:focus{left:0}
 html{scroll-behavior:smooth}
 body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
 img{max-width:100%;display:block}

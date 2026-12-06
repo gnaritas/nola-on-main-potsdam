@@ -19,15 +19,6 @@
    "alt": "NOLA ON MAIN storefront at 41 Market Street, Potsdam, decorated for the holidays"
   },
   {
-   "file": "gph-2.jpg",
-   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939650677_122204148386938821_2247349343337775700_n.jpg",
-   "bytes": 145425,
-   "w": 1200,
-   "h": 1052,
-   "sha256": "64b4e445433ff3c6c40bbd24625e3084a9e28587cf3509194bad688812738d95",
-   "alt": "NOLA ON MAIN on Main Street, Potsdam, on a holiday night"
-  },
-  {
    "file": "gph-3.jpg",
    "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/939651217_122204148356938821_3043402931797273036_n.jpg",
    "bytes": 147002,
@@ -50,6 +41,6 @@
  "sources": {
   "google_gmb": 1,
   "facebook_page_posts": 3,
-  "note": "google photo via shop_photos.py harvest (fid 0x4cccddb66ad60767:0x8711f4e8f9223fe); fb-6/fb-5/fb-3 from the shop's own Facebook page post images (facebook.com/p/NOLA-on-MAIN-61578164652134), vision-checked 2026-12-06; fb-4 held back (hazy, POS screen)"
+  "note": "google photo via shop_photos.py harvest (fid 0x4cccddb66ad60767:0x8711f4e8f9223fe); fb-6/fb-5/fb-3 from the shop's own Facebook page post images (facebook.com/p/NOLA-on-MAIN-61578164652134), vision-checked 2026-12-06; fb-4 held back (hazy, POS screen); gph-2.jpg (night street crowd) held back \u2014 weakest composition, page-weight cap"
  }
 }
